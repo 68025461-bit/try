@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+}
+
+nav {
+  overflow: hidden;
+  padding: 10px;
+  background-color: #706a6a;
+}
+
+nav a {
+  float: left;
+  display: block;
+  color: white;
+  margin-left: 12px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #a51e1e;
+}
+
+@media screen and (max-width: 640px) {
+  nav a {
+    float: none;
+    width: 100%;
+  }
+}
